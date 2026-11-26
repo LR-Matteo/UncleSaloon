@@ -71,7 +71,7 @@ window.MEMBRES = [
   {
     rang: '9', couleur: 'carreau',
     role: 'Recrue de 2020',
-    surnom: '[Surnom]',
+    surnom: 'Fantôme',
     nom: 'Enzo',
     statut: 'Recherché',
     crime: '[Son crime le plus célèbre au Saloon]',
