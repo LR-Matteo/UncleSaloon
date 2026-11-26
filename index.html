@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uncle Saloon</title>
+  <meta name="description" content="Le Saloon de la bande. Entrez, les portes ne ferment jamais.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#16100b">
+  <meta property="og:title" content="Uncle Saloon">
+  <meta property="og:description" content="Entrez. Les portes ne ferment jamais.">
+  <meta property="og:type" content="website">
+  <!-- Aperçu WhatsApp/Messenger : déposez assets/img/apercu.jpg (1200×630) puis remplacez VOTRE-SITE par l'adresse Netlify -->
+  <!-- <meta property="og:image" content="https://VOTRE-SITE.netlify.app/assets/img/apercu.jpg"> -->
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Holtwood+One+SC&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Six+Caps&display=swap">
+  <link rel="stylesheet" href="assets/css/saloon.css">
+</head>
+<body class="page-accueil">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Uncle Saloon, accueil">
+      <span class="brand__uncle">UNCLE</span><span class="brand__saloon">SALOON</span>
+    </a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html" aria-current="page">Le Saloon</a></li>
+        <li><a href="membres.html">Les Hors-la-loi</a></li>
+        <li><a href="histoire.html">La Ligne</a></li>
+        <li><a href="commandements.html">Les Commandements</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <!-- HÉROS -->
+    <section class="hero">
+      <p class="eyebrow">Licence de débit n° 001 · Ouvert depuis [ANNÉE] · [VILLE]</p>
+      <h1 class="logotype">
+        <span class="logotype__uncle">UNCLE</span>
+        <span class="logotype__saloon">SALOON</span>
+      </h1>
+      <p class="hero__devise">Entrez. Les portes ne ferment jamais.</p>
+    </section>
+
+    <!-- PHOTO DE GROUPE DERRIÈRE LES PORTES BATTANTES -->
+    <section class="entree" aria-label="Photo du groupe">
+      <figure class="portes">
+        <div class="portes__cadre">
+          <div class="photo photo--groupe">
+            <span class="photo__tag">Photo de groupe n°1 · 16:9</span>
+            <!-- Déposez votre photo ici : assets/img/groupe-1.jpg -->
+            <img src="assets/img/groupe-1.jpg" alt="La bande du Uncle Saloon au complet" onerror="this.remove()">
+          </div>
+          <div class="portes__battants" aria-hidden="true">
+            <div class="battant battant--g"></div>
+            <div class="battant battant--d"></div>
+          </div>
+        </div>
+        <div class="portes__seuil" aria-hidden="true"></div>
+        <figcaption>[Légende : le lieu, la date, l'occasion. Ex. « Le soir où tout a commencé »]</figcaption>
+      </figure>
+    </section>
+
+    <!-- BANDEAU -->
+    <div class="bandeau" aria-hidden="true">
+      <div class="bandeau__piste">
+        <span>Whisky · Mauvaise foi · Fidélité ·</span><span>Ce qui se dit au Saloon reste au Saloon ·</span><span>Le dernier arrivé paie ·</span><span>Pas de shérif, que des oncles ·</span>
+        <span>Whisky · Mauvaise foi · Fidélité ·</span><span>Ce qui se dit au Saloon reste au Saloon ·</span><span>Le dernier arrivé paie ·</span><span>Pas de shérif, que des oncles ·</span>
+      </div>
+    </div>
+
+    <!-- LES TROIS AFFICHES -->
+    <section class="programme" aria-labelledby="titre-programme">
+      <div class="container">
+        <div class="programme__tete">
+          <h2 id="titre-programme">Au programme<br><span>ce soir</span></h2>
+          <p>Trois affiches clouées au mur du Saloon. Chacune mène quelque part. Aucune ne mène au droit chemin.</p>
+        </div>
+        <div class="affiches">
+          <a class="affiche affiche--papier" href="membres.html">
+            <span class="affiche__sur">Avis au public · I</span>
+            <span class="affiche__titre">Le Registre</span>
+            <span class="affiche__grand">[N] hors-la-loi</span>
+            <span class="affiche__trait" aria-hidden="true"></span>
+            <span class="affiche__texte">Portraits, surnoms, primes et crimes avoués de chaque membre.</span>
+            <span class="affiche__cta">Consulter le registre →</span>
+          </a>
+          <a class="affiche affiche--nuit" href="histoire.html">
+            <span class="affiche__sur">Horaires des trains · II</span>
+            <span class="affiche__titre">La Ligne</span>
+            <span class="affiche__grand">[ANNÉE] → auj.</span>
+            <span class="affiche__trait" aria-hidden="true"></span>
+            <span class="affiche__texte">L'histoire du Saloon, gare par gare, de la première tournée à aujourd'hui.</span>
+            <span class="affiche__cta">Monter à bord →</span>
+          </a>
+          <a class="affiche affiche--sang" href="commandements.html">
+            <span class="affiche__sur">Proclamation · III</span>
+            <span class="affiche__titre">La Loi</span>
+            <span class="affiche__grand">X commandements</span>
+            <span class="affiche__trait" aria-hidden="true"></span>
+            <span class="affiche__texte">À lire avant de s'asseoir. Nul n'est censé ignorer la loi du Saloon.</span>
+            <span class="affiche__cta">Lire la loi →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANIFESTE -->
+    <section class="manifeste" aria-labelledby="titre-manifeste">
+      <div class="container">
+        <figure class="polaroid">
+          <div class="polaroid__cadre">
+            <div class="photo photo--groupe">
+              <span class="photo__tag">Photo de groupe n°2 · 4:5</span>
+              <!-- Déposez votre photo ici : assets/img/groupe-2.jpg -->
+              <img src="assets/img/groupe-2.jpg" alt="La bande, prise sur le vif" loading="lazy" onerror="this.remove()">
+            </div>
+          </div>
+          <figcaption>[Une photo plus intime, prise sur le vif]</figcaption>
+        </figure>
+        <div class="manifeste__texte">
+          <p class="eyebrow">Le manifeste</p>
+          <h2 id="titre-manifeste">Le Saloon n'est pas un lieu.</h2>
+          <p class="lead">C'est [ce qui vous réunit vraiment, en une phrase : une table, une date, une blague qui dure depuis dix ans].</p>
+          <p class="muted">[Deux ou trois phrases sur l'origine du nom « Uncle Saloon ». Qui est l'oncle ? Pourquoi un saloon ?]</p>
+          <div class="btn-row">
+            <a class="btn btn--plein" href="histoire.html">Lire notre histoire</a>
+            <a class="btn btn--contour" href="membres.html">Voir la bande</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html" aria-label="Uncle Saloon, accueil"><span class="brand__uncle">UNCLE</span><span class="brand__saloon">SALOON</span></a>
+    <p>Fermé : jamais · Ouvert : parfois · Est. [ANNÉE]</p>
+  </footer>
+</body>
+</html>

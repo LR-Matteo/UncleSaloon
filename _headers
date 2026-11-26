@@ -1,0 +1,13 @@
+# En-têtes HTTP lus par Netlify (fonctionne aussi avec un dépôt par glisser-déposer).
+# Site privé de la bande : on demande aux moteurs de recherche de ne pas l'indexer.
+# Pour apparaître sur Google, supprimez la ligne X-Robots-Tag, le fichier robots.txt
+# et la balise <meta name="robots"> de chaque page.
+
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+
+/assets/*
+  Cache-Control: public, max-age=86400

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Les Hors-la-loi · Uncle Saloon</title>
+  <meta name="description" content="Le registre des membres du Uncle Saloon.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#16100b">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Holtwood+One+SC&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Six+Caps&display=swap">
+  <link rel="stylesheet" href="assets/css/saloon.css">
+  <script src="assets/js/membres-data.js" defer></script>
+  <script src="assets/js/membres.js" defer></script>
+</head>
+<body class="page-membres">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Uncle Saloon, accueil">
+      <span class="brand__uncle">UNCLE</span><span class="brand__saloon">SALOON</span>
+    </a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Le Saloon</a></li>
+        <li><a href="membres.html" aria-current="page">Les Hors-la-loi</a></li>
+        <li><a href="histoire.html">La Ligne</a></li>
+        <li><a href="commandements.html">Les Commandements</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="titre-page">
+      <div class="container">
+        <div>
+          <p class="eyebrow">Le Registre · <span id="nb-fiches">0</span> fiches</p>
+          <h1>Les Hors-la-loi</h1>
+        </div>
+        <p class="intro">Toute la bande, distribuée comme une main de poker. Tirez une carte pour ouvrir le dossier.</p>
+      </div>
+    </section>
+
+    <!-- DOSSIER : rempli automatiquement depuis assets/js/membres-data.js -->
+    <section class="dossier-zone" aria-label="Dossier du membre sélectionné">
+      <div class="container">
+        <article class="dossier" id="dossier" aria-live="polite">
+          <div class="dossier__galerie">
+            <div class="photo" id="d-photo">
+              <span class="photo__tag" id="d-tag">Photo</span>
+              <span class="dossier__carte" id="d-carte"></span>
+            </div>
+            <div class="vignettes" id="d-vignettes" role="group" aria-label="Photos du membre"></div>
+          </div>
+          <div class="dossier__fiche fiche">
+            <div class="fiche__tete">
+              <span>Fiche n° <span id="d-num">001</span></span>
+              <span class="tampon" id="d-statut"></span>
+            </div>
+            <div class="fiche__nom">
+              <p class="fiche__role" id="d-role"></p>
+              <h2 id="d-surnom"></h2>
+              <p class="fiche__alias">alias <span id="d-nom"></span></p>
+            </div>
+            <dl>
+              <dt>Recherché pour</dt><dd id="d-crime"></dd>
+              <dt>Au comptoir</dt><dd id="d-boisson"></dd>
+              <dt>Arme fatale</dt><dd id="d-arme"></dd>
+              <dt>Membre depuis</dt><dd id="d-depuis"></dd>
+            </dl>
+            <blockquote>« <span id="d-citation"></span> »</blockquote>
+            <div class="fiche__prime"><span>Prime</span><strong id="d-prime"></strong></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- LE JEU DE CARTES -->
+    <section class="jeu" aria-labelledby="titre-jeu">
+      <div class="container">
+        <h2 id="titre-jeu">La main du Saloon</h2>
+        <ul class="cartes" id="cartes"></ul>
+        <p class="note">Une carte par membre. Une figure (A, R, D, V) pour les fondateurs, un chiffre pour les recrues.</p>
+        <noscript><p class="note">Activez JavaScript pour ouvrir les dossiers.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html" aria-label="Uncle Saloon, accueil"><span class="brand__uncle">UNCLE</span><span class="brand__saloon">SALOON</span></a>
+    <a href="histoire.html">Page suivante : La Ligne →</a>
+  </footer>
+</body>
+</html>

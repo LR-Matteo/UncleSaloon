@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Ligne · Uncle Saloon</title>
+  <meta name="description" content="L'histoire du Uncle Saloon, gare par gare.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#16100b">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Holtwood+One+SC&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Six+Caps&display=swap">
+  <link rel="stylesheet" href="assets/css/saloon.css">
+</head>
+<body class="page-histoire">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Uncle Saloon, accueil">
+      <span class="brand__uncle">UNCLE</span><span class="brand__saloon">SALOON</span>
+    </a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Le Saloon</a></li>
+        <li><a href="membres.html">Les Hors-la-loi</a></li>
+        <li><a href="histoire.html" aria-current="page">La Ligne</a></li>
+        <li><a href="commandements.html">Les Commandements</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="crepuscule">
+      <div class="container">
+        <p class="eyebrow">Uncle Saloon Railroad Co. · Ligne unique · Aller simple</p>
+        <h1>La Ligne</h1>
+        <p class="intro">L'histoire du Saloon, de la première tournée à aujourd'hui. Chaque date est une gare ; aucune n'est un terminus.</p>
+      </div>
+    </section>
+
+    <!-- TABLEAU DES DÉPARTS (résumé) -->
+    <section class="departs" aria-labelledby="titre-tableau">
+      <div class="tableau">
+        <h2 id="titre-tableau"><span>Tableau des départs</span><span>Voie unique</span></h2>
+        <table>
+          <thead>
+            <tr><th scope="col">Départ</th><th scope="col">Gare</th><th scope="col">Voie</th><th scope="col">État</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>2019</td><td><a href="#gare-1">Création du Uncle Saloon</a></td><td>1</td><td class="etat">À l'heure</td></tr>
+            <tr><td>2019</td><td><a href="#gare-2">Arrivée de Matteo</a></td><td>2</td><td class="etat">À l'heure</td></tr>
+            <tr><td>2020</td><td><a href="#gare-3">Arrivée d'Enzo</a></td><td>3</td><td class="etat">À l'heure</td></tr>
+            <tr><td>2020</td><td><a href="#gare-4">Arrivée d'Alec</a></td><td>4</td><td class="etat">À l'heure</td></tr>
+            <tr><td>2021</td><td><a href="#gare-5">Arrivée de Louis</a></td><td>5</td><td class="etat">À l'heure</td></tr>
+            <tr><td>2021</td><td><a href="#gare-6">Arrivée d'Etienne et Maxime</a></td><td>6</td><td class="etat">À l'heure</td></tr>
+            <tr><td>2021</td><td><a href="#gare-7">Arrivée de Barthélémy</a></td><td>7</td><td class="etat">À l'heure</td></tr>
+            <tr><td>2022</td><td><a href="#gare-8">Bannissement du compte de Nathan</a></td><td>8</td><td class="etat etat--supprime">Supprimé</td></tr>
+            <tr><td>1er janvier 2023</td><td><a href="#gare-9">Nouvel an chez Louis</a></td><td>9</td><td class="etat">À l'heure</td></tr>
+            <tr><td>Été 2024</td><td><a href="#gare-10">Voyage à O'Gliss Parc</a></td><td>10</td><td class="etat">À l'heure</td></tr>
+            <tr><td>Hiver 2024</td><td><a href="#gare-11">Réunion au Dorat</a></td><td>11</td><td class="etat">À l'heure</td></tr>
+            <tr><td>Hiver 2024</td><td><a href="#gare-12">Arrivée de Maxens</a></td><td>12</td><td class="etat">À l'heure</td></tr>
+            <tr><td>10 juin 2025</td><td><a href="#gare-13">Création du UncleSaloon ANTIFA</a></td><td>13</td><td class="etat">Correspondance</td></tr>
+            <tr><td>1er janvier 2026</td><td><a href="#gare-14">Nouvel an chez tonton Nathan</a></td><td>14</td><td class="etat">À l'heure</td></tr>
+            <tr><td>Janvier 2026</td><td><a href="#gare-15">Début de la trêve</a></td><td>15</td><td class="etat etat--retard">Retardé</td></tr>
+            <tr><td>1er mars 2026</td><td><a href="#gare-16">Fin de la trêve</a></td><td>16</td><td class="etat">À l'heure</td></tr>
+            <tr><td>4 septembre 2026</td><td><a href="#gare-17">Instauration des commandements du Saloon</a></td><td>17</td><td class="etat">À l'heure</td></tr>
+            <tr><td>Octobre 2026</td><td><a href="#gare-18">Révolution du Saloon</a></td><td>18</td><td class="etat">Embarquement</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- LA VOIE : une <li class="gare"> par étape.
+         Pour ajouter une gare, copiez un bloc <li> entier et changez le numéro.
+         Ajoutez "station--papier" à la classe de <article> pour une gare sur papier clair. -->
+    <section class="voie" aria-label="Frise chronologique">
+      <ol class="gares">
+        <li class="gare" id="gare-1">
+          <span class="gare__num" aria-hidden="true">1</span>
+          <article class="station">
+            <div class="station__tete"><span class="station__panneau">Gare n° 1</span><span class="station__lieu">Gare de départ</span></div>
+            <p class="station__annee">2019</p>
+            <h3>Création du Uncle Saloon</h3>
+            <p>Nathan et Florent ouvrent les portes du Saloon. Le premier train quitte le quai.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 1</span><img src="assets/img/histoire/gare-1.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-2">
+          <span class="gare__num" aria-hidden="true">2</span>
+          <article class="station station--papier">
+            <div class="station__tete"><span class="station__panneau">Gare n° 2</span><span class="station__lieu">Quai des recrues</span></div>
+            <p class="station__annee">2019</p>
+            <h3>Arrivée de Matteo</h3>
+            <p>Matteo monte à bord.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 2</span><img src="assets/img/histoire/gare-2.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-3">
+          <span class="gare__num" aria-hidden="true">3</span>
+          <article class="station">
+            <div class="station__tete"><span class="station__panneau">Gare n° 3</span><span class="station__lieu">Quai des recrues</span></div>
+            <p class="station__annee">2020</p>
+            <h3>Arrivée d'Enzo</h3>
+            <p>Enzo monte à bord.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 3</span><img src="assets/img/histoire/gare-3.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-4">
+          <span class="gare__num" aria-hidden="true">4</span>
+          <article class="station">
+            <div class="station__tete"><span class="station__panneau">Gare n° 4</span><span class="station__lieu">Quai des recrues</span></div>
+            <p class="station__annee">2020</p>
+            <h3>Arrivée d'Alec</h3>
+            <p>Alec monte à bord.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 4</span><img src="assets/img/histoire/gare-4.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-5">
+          <span class="gare__num" aria-hidden="true">5</span>
+          <article class="station station--papier">
+            <div class="station__tete"><span class="station__panneau">Gare n° 5</span><span class="station__lieu">Quai des recrues</span></div>
+            <p class="station__annee">2021</p>
+            <h3>Arrivée de Louis</h3>
+            <p>Louis monte à bord.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 5</span><img src="assets/img/histoire/gare-5.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-6">
+          <span class="gare__num" aria-hidden="true">6</span>
+          <article class="station">
+            <div class="station__tete"><span class="station__panneau">Gare n° 6</span><span class="station__lieu">Quai des recrues</span></div>
+            <p class="station__annee">2021</p>
+            <h3>Arrivée d'Etienne et Maxime</h3>
+            <p>Etienne et Maxime montent à bord, ensemble.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 6</span><img src="assets/img/histoire/gare-6.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-7">
+          <span class="gare__num" aria-hidden="true">7</span>
+          <article class="station">
+            <div class="station__tete"><span class="station__panneau">Gare n° 7</span><span class="station__lieu">Quai des recrues</span></div>
+            <p class="station__annee">2021</p>
+            <h3>Arrivée de Barthélémy</h3>
+            <p>Barthélémy monte à bord.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 7</span><img src="assets/img/histoire/gare-7.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-8">
+          <span class="gare__num" aria-hidden="true">8</span>
+          <article class="station station--papier">
+            <div class="station__tete"><span class="station__panneau">Gare n° 8</span><span class="station__lieu">Voie de garage</span></div>
+            <p class="station__annee">2022</p>
+            <h3>Bannissement du compte de Nathan</h3>
+            <p>Le compte de Nathan est banni. Fin d'un règne.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 8</span><img src="assets/img/histoire/gare-8.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-9">
+          <span class="gare__num" aria-hidden="true">9</span>
+          <article class="station">
+            <div class="station__tete"><span class="station__panneau">Gare n° 9</span><span class="station__lieu">Chez Louis</span></div>
+            <p class="station__annee">2023</p>
+            <p class="station__jour">1er janvier</p>
+            <h3>Nouvel an chez Louis</h3>
+            <p>Le Saloon passe la nouvelle année chez Louis.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 9</span><img src="assets/img/histoire/gare-9.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-10">
+          <span class="gare__num" aria-hidden="true">10</span>
+          <article class="station">
+            <div class="station__tete"><span class="station__panneau">Gare n° 10</span><span class="station__lieu">O'Gliss Parc</span></div>
+            <p class="station__annee">2024</p>
+            <p class="station__jour">Été</p>
+            <h3>Voyage à O'Gliss Parc</h3>
+            <p>Le Saloon part en voyage à O'Gliss Parc.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 10</span><img src="assets/img/histoire/gare-10.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-11">
+          <span class="gare__num" aria-hidden="true">11</span>
+          <article class="station station--papier">
+            <div class="station__tete"><span class="station__panneau">Gare n° 11</span><span class="station__lieu">Le Dorat</span></div>
+            <p class="station__annee">2024</p>
+            <p class="station__jour">Hiver</p>
+            <h3>Réunion au Dorat</h3>
+            <p>La bande se réunit au Dorat.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 11</span><img src="assets/img/histoire/gare-11.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-12">
+          <span class="gare__num" aria-hidden="true">12</span>
+          <article class="station">
+            <div class="station__tete"><span class="station__panneau">Gare n° 12</span><span class="station__lieu">Quai des recrues</span></div>
+            <p class="station__annee">2024</p>
+            <p class="station__jour">Hiver</p>
+            <h3>Arrivée de Maxens</h3>
+            <p>Maxens monte à bord.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 12</span><img src="assets/img/histoire/gare-12.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-13">
+          <span class="gare__num" aria-hidden="true">13</span>
+          <article class="station">
+            <div class="station__tete"><span class="station__panneau">Gare n° 13</span><span class="station__lieu">Embranchement</span></div>
+            <p class="station__annee">2025</p>
+            <p class="station__jour">10 juin</p>
+            <h3>Création du UncleSaloon ANTIFA</h3>
+            <p>Une nouvelle ligne s'ouvre : le UncleSaloon ANTIFA.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 13</span><img src="assets/img/histoire/gare-13.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-14">
+          <span class="gare__num" aria-hidden="true">14</span>
+          <article class="station station--papier">
+            <div class="station__tete"><span class="station__panneau">Gare n° 14</span><span class="station__lieu">Chez tonton Nathan</span></div>
+            <p class="station__annee">2026</p>
+            <p class="station__jour">1er janvier</p>
+            <h3>Nouvel an chez tonton Nathan</h3>
+            <p>Le Saloon passe la nouvelle année chez tonton Nathan.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 14</span><img src="assets/img/histoire/gare-14.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-15">
+          <span class="gare__num" aria-hidden="true">15</span>
+          <article class="station">
+            <div class="station__tete"><span class="station__panneau">Gare n° 15</span><span class="station__lieu">Voie neutralisée</span></div>
+            <p class="station__annee">2026</p>
+            <p class="station__jour">Janvier</p>
+            <h3>Début de la trêve</h3>
+            <p>Début de la trêve. Les trains restent à quai.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 15</span><img src="assets/img/histoire/gare-15.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-16">
+          <span class="gare__num" aria-hidden="true">16</span>
+          <article class="station">
+            <div class="station__tete"><span class="station__panneau">Gare n° 16</span><span class="station__lieu">Reprise du trafic</span></div>
+            <p class="station__annee">2026</p>
+            <p class="station__jour">1er mars</p>
+            <h3>Fin de la trêve</h3>
+            <p>Fin de la trêve. Cette date devient la date officielle du groupe.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 16</span><img src="assets/img/histoire/gare-16.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-17">
+          <span class="gare__num" aria-hidden="true">17</span>
+          <article class="station station--papier">
+            <div class="station__tete"><span class="station__panneau">Gare n° 17</span><span class="station__lieu">Gare centrale</span></div>
+            <p class="station__annee">2026</p>
+            <p class="station__jour">4 septembre</p>
+            <h3>Instauration des commandements du Saloon</h3>
+            <p>Les <a href="commandements.html">commandements du Saloon</a> sont instaurés.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 17</span><img src="assets/img/histoire/gare-17.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+
+        <li class="gare" id="gare-18">
+          <span class="gare__num" aria-hidden="true">18</span>
+          <article class="station">
+            <div class="station__tete"><span class="station__panneau">Gare n° 18</span><span class="station__lieu">Prochain arrêt</span></div>
+            <p class="station__annee">2026</p>
+            <p class="station__jour">Octobre</p>
+            <h3>Révolution du Saloon</h3>
+            <p>La Révolution du Saloon.</p>
+            <div class="photo photo--groupe"><span class="photo__tag">Photo de la gare n° 18</span><img src="assets/img/histoire/gare-18.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <section class="terminus">
+      <span class="terminus__butoir" aria-hidden="true"></span>
+      <h2>Terminus ? Jamais.</h2>
+      <p>La prochaine gare s'écrit au prochain verre.</p>
+      <a class="btn btn--plein" href="commandements.html">Page suivante : la Loi →</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="index.html" aria-label="Uncle Saloon, accueil"><span class="brand__uncle">UNCLE</span><span class="brand__saloon">SALOON</span></a>
+    <p>Fermé : jamais · Ouvert : parfois</p>
+  </footer>
+</body>
+</html>

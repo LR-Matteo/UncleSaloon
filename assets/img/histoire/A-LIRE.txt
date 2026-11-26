@@ -1,0 +1,3 @@
+Deposez ici les photos de la frise :
+gare-1.jpg, gare-2.jpg ... gare-18.jpg (une par gare, le numero suit l'ordre de la frise).
+Format paysage 3:2 conseille, 1600 px max, moins de 400 Ko.

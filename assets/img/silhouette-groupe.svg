@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 450">
+  <defs>
+    <g id="f"><path d="M10 170 Q10 112 50 106 Q90 112 90 170 Z"/><circle cx="50" cy="78" r="21"/><path d="M33 61 Q35 34 50 36 Q65 34 67 61 Z"/><ellipse cx="50" cy="61" rx="34" ry="6"/></g>
+  </defs>
+  <g fill="#120b07" opacity=".92">
+    <use xlink:href="#f" href="#f" transform="translate(150 255) scale(1.15)"/>
+    <use xlink:href="#f" href="#f" transform="translate(255 228) scale(1.35)"/>
+    <use xlink:href="#f" href="#f" transform="translate(360 196) scale(1.5)"/>
+    <use xlink:href="#f" href="#f" transform="translate(480 230) scale(1.32)"/>
+    <use xlink:href="#f" href="#f" transform="translate(575 256) scale(1.12)"/>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+Deposez ici les photos des membres :
+1-portrait.jpg, 1-sur-le-fait.jpg, 1-archive.jpg, 1-pire.jpg
+2-portrait.jpg ... et ainsi de suite (le numero = l'ordre dans assets/js/membres-data.js).
+Format portrait 4:5 conseille, 1600 px max, moins de 400 Ko.

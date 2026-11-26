@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="g" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#c2493a"/><stop offset=".5" stop-color="#9b2f22"/><stop offset="1" stop-color="#5e1810"/></radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#g)"/>
+  <circle cx="32" cy="32" r="25" fill="none" stroke="#eadcc0" stroke-opacity=".35" stroke-width="1.5"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Impact, 'Arial Narrow', sans-serif" font-size="30" fill="#eadcc0" letter-spacing="1">US</text>
+</svg>
