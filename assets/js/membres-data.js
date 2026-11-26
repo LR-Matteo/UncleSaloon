@@ -13,14 +13,14 @@
 window.MEMBRES = [
   {
     rang: 'A', couleur: 'pique',
-    role: 'Le Patriarche',
-    surnom: '[Surnom]',
-    nom: '[Prénom Nom]',
+    role: 'Cofondateur',
+    surnom: 'Brochard',
+    nom: 'Florent',
     statut: 'Fondateur',
     crime: '[Son crime le plus célèbre au Saloon]',
-    boisson: '[Sa boisson, toujours la même]',
-    arme: '[Son talent ou son arme de prédilection]',
-    depuis: '[Année] · membre fondateur',
+    boisson: '[Sa boisson]',
+    arme: '[Son arme fatale]',
+    depuis: '2019 · membre fondateur',
     citation: '[Sa phrase culte]',
     prime: '$ [000]',
     photos: [
@@ -32,14 +32,14 @@ window.MEMBRES = [
   },
   {
     rang: 'R', couleur: 'coeur',
-    role: 'Le Barman',
-    surnom: '[Surnom]',
-    nom: '[Prénom Nom]',
-    statut: 'Recherché',
+    role: 'Cofondateur · Roi déchu',
+    surnom: 'Vinaigre',
+    nom: 'Nathan',
+    statut: 'Fondateur',
     crime: '[Son crime le plus célèbre au Saloon]',
     boisson: '[Sa boisson]',
     arme: '[Son arme fatale]',
-    depuis: '[Année]',
+    depuis: '2019 · membre fondateur',
     citation: '[Sa phrase culte]',
     prime: '$ [000]',
     photos: [
@@ -50,15 +50,15 @@ window.MEMBRES = [
     ]
   },
   {
-    rang: 'D', couleur: 'trefle',
-    role: 'La Gâchette',
-    surnom: '[Surnom]',
-    nom: '[Prénom Nom]',
+    rang: '10', couleur: 'trefle',
+    role: 'Recrue de 2019',
+    surnom: 'Matelot',
+    nom: 'Matteo',
     statut: 'Recherché',
     crime: '[Son crime le plus célèbre au Saloon]',
     boisson: '[Sa boisson]',
     arme: '[Son arme fatale]',
-    depuis: '[Année]',
+    depuis: '2019',
     citation: '[Sa phrase culte]',
     prime: '$ [000]',
     photos: [
@@ -69,15 +69,15 @@ window.MEMBRES = [
     ]
   },
   {
-    rang: 'V', couleur: 'carreau',
-    role: 'Le Joueur',
+    rang: '9', couleur: 'carreau',
+    role: 'Recrue de 2020',
     surnom: '[Surnom]',
-    nom: '[Prénom Nom]',
-    statut: 'En cavale',
+    nom: 'Enzo',
+    statut: 'Recherché',
     crime: '[Son crime le plus célèbre au Saloon]',
     boisson: '[Sa boisson]',
     arme: '[Son arme fatale]',
-    depuis: '[Année]',
+    depuis: '2020',
     citation: '[Sa phrase culte]',
     prime: '$ [000]',
     photos: [
@@ -88,15 +88,15 @@ window.MEMBRES = [
     ]
   },
   {
-    rang: '10', couleur: 'pique',
-    role: 'Le Shérif autoproclamé',
-    surnom: '[Surnom]',
-    nom: '[Prénom Nom]',
+    rang: '8', couleur: 'pique',
+    role: 'Recrue de 2020',
+    surnom: 'Alex',
+    nom: 'Alec',
     statut: 'Recherché',
     crime: '[Son crime le plus célèbre au Saloon]',
     boisson: '[Sa boisson]',
     arme: '[Son arme fatale]',
-    depuis: '[Année]',
+    depuis: '2020',
     citation: '[Sa phrase culte]',
     prime: '$ [000]',
     photos: [
@@ -107,15 +107,15 @@ window.MEMBRES = [
     ]
   },
   {
-    rang: '9', couleur: 'coeur',
-    role: 'Le Pianiste',
-    surnom: '[Surnom]',
-    nom: '[Prénom Nom]',
-    statut: 'Recrue',
+    rang: '7', couleur: 'coeur',
+    role: 'Recrue de 2021',
+    surnom: 'Loulou',
+    nom: 'Louis',
+    statut: 'Recherché',
     crime: '[Son crime le plus célèbre au Saloon]',
     boisson: '[Sa boisson]',
     arme: '[Son arme fatale]',
-    depuis: '[Année]',
+    depuis: '2021',
     citation: '[Sa phrase culte]',
     prime: '$ [000]',
     photos: [
@@ -123,6 +123,82 @@ window.MEMBRES = [
       { src: 'assets/img/membres/6-sur-le-fait.jpg', legende: 'Sur le fait' },
       { src: 'assets/img/membres/6-archive.jpg', legende: 'Archive' },
       { src: 'assets/img/membres/6-pire.jpg', legende: 'Pire photo' }
+    ]
+  },
+  {
+    rang: '6', couleur: 'trefle',
+    role: 'Recrue de 2021',
+    surnom: 'Grand noir',
+    nom: 'Etienne',
+    statut: 'Recherché',
+    crime: '[Son crime le plus célèbre au Saloon]',
+    boisson: '[Sa boisson]',
+    arme: '[Son arme fatale]',
+    depuis: '2021',
+    citation: '[Sa phrase culte]',
+    prime: '$ [000]',
+    photos: [
+      { src: 'assets/img/membres/7-portrait.jpg', legende: 'Portrait officiel' },
+      { src: 'assets/img/membres/7-sur-le-fait.jpg', legende: 'Sur le fait' },
+      { src: 'assets/img/membres/7-archive.jpg', legende: 'Archive' },
+      { src: 'assets/img/membres/7-pire.jpg', legende: 'Pire photo' }
+    ]
+  },
+  {
+    rang: '5', couleur: 'carreau',
+    role: 'Recrue de 2021',
+    surnom: 'Thierry',
+    nom: 'Maxime',
+    statut: 'Recherché',
+    crime: '[Son crime le plus célèbre au Saloon]',
+    boisson: '[Sa boisson]',
+    arme: '[Son arme fatale]',
+    depuis: '2021',
+    citation: '[Sa phrase culte]',
+    prime: '$ [000]',
+    photos: [
+      { src: 'assets/img/membres/8-portrait.jpg', legende: 'Portrait officiel' },
+      { src: 'assets/img/membres/8-sur-le-fait.jpg', legende: 'Sur le fait' },
+      { src: 'assets/img/membres/8-archive.jpg', legende: 'Archive' },
+      { src: 'assets/img/membres/8-pire.jpg', legende: 'Pire photo' }
+    ]
+  },
+  {
+    rang: '4', couleur: 'pique',
+    role: 'Recrue de 2021',
+    surnom: 'Barthoche',
+    nom: 'Barthélémy',
+    statut: 'Recherché',
+    crime: '[Son crime le plus célèbre au Saloon]',
+    boisson: '[Sa boisson]',
+    arme: '[Son arme fatale]',
+    depuis: '2021',
+    citation: '[Sa phrase culte]',
+    prime: '$ [000]',
+    photos: [
+      { src: 'assets/img/membres/9-portrait.jpg', legende: 'Portrait officiel' },
+      { src: 'assets/img/membres/9-sur-le-fait.jpg', legende: 'Sur le fait' },
+      { src: 'assets/img/membres/9-archive.jpg', legende: 'Archive' },
+      { src: 'assets/img/membres/9-pire.jpg', legende: 'Pire photo' }
+    ]
+  },
+  {
+    rang: '3', couleur: 'coeur',
+    role: 'Recrue de 2024',
+    surnom: 'Raphaël Gluksmann',
+    nom: 'Maxens',
+    statut: 'Recherché',
+    crime: '[Son crime le plus célèbre au Saloon]',
+    boisson: '[Sa boisson]',
+    arme: '[Son arme fatale]',
+    depuis: 'Hiver 2024',
+    citation: '[Sa phrase culte]',
+    prime: '$ [000]',
+    photos: [
+      { src: 'assets/img/membres/10-portrait.jpg', legende: 'Portrait officiel' },
+      { src: 'assets/img/membres/10-sur-le-fait.jpg', legende: 'Sur le fait' },
+      { src: 'assets/img/membres/10-archive.jpg', legende: 'Archive' },
+      { src: 'assets/img/membres/10-pire.jpg', legende: 'Pire photo' }
     ]
   }
 ];
