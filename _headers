@@ -9,5 +9,8 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
 
-/assets/*
+# Seules les photos restent 24 h en cache. Le CSS et le JS gardent le réglage
+# par défaut de Netlify (revérifiés à chaque visite) : une modification
+# apparaît donc tout de suite, sans vider le cache.
+/assets/img/*
   Cache-Control: public, max-age=86400
