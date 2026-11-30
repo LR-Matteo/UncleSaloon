@@ -81,6 +81,56 @@
     vignettes.forEach(function (v, j) { v.setAttribute('aria-pressed', j === k ? 'true' : 'false'); });
   }
 
+  /* Le barillet : une ligne par caractéristique, 6 chambres,
+     autant de balles que la note (0 à 6). */
+  function construireBarillet(m) {
+    var liste = $('d-barillet');
+    liste.textContent = '';
+    var notes = m.barillet || {};
+    Object.keys(notes).forEach(function (nom) {
+      var note = Math.max(0, Math.min(6, parseInt(notes[nom], 10) || 0));
+      var li = document.createElement('li');
+      var libelle = document.createElement('span');
+      libelle.className = 'barillet__nom';
+      libelle.textContent = nom;
+      var balles = document.createElement('span');
+      balles.className = 'balles';
+      balles.setAttribute('role', 'img');
+      balles.setAttribute('aria-label', note + ' balle' + (note > 1 ? 's' : '') + ' sur 6');
+      for (var b = 0; b < 6; b++) {
+        var balle = document.createElement('span');
+        balle.className = 'balle' + (b < note ? ' balle--pleine' : '');
+        balles.appendChild(balle);
+      }
+      li.append(libelle, balles);
+      liste.appendChild(li);
+    });
+    liste.parentNode.hidden = !liste.children.length;
+  }
+
+  /* Les témoignages : ce que les autres membres disent de lui. */
+  function construireTemoignages(m) {
+    var zone = $('d-temoignages');
+    zone.textContent = '';
+    (m.temoignages || []).forEach(function (t) {
+      if (!t || !t.texte) return;
+      var fig = document.createElement('figure');
+      fig.className = 'temoignage';
+      var bq = document.createElement('blockquote');
+      var p = document.createElement('p');
+      p.textContent = '« ' + t.texte + ' »';
+      bq.appendChild(p);
+      fig.appendChild(bq);
+      if (t.auteur) {
+        var cap = document.createElement('figcaption');
+        cap.textContent = '— ' + t.auteur;
+        fig.appendChild(cap);
+      }
+      zone.appendChild(fig);
+    });
+    zone.parentNode.hidden = !zone.children.length;
+  }
+
   function choisir(i, k, majAdresse) {
     if (!membres.length) return;
     courant = Math.max(0, Math.min(i, membres.length - 1));
@@ -91,12 +141,10 @@
     $('d-role').textContent = m.role || '';
     $('d-surnom').textContent = m.surnom || '';
     $('d-nom').textContent = m.nom || '';
-    $('d-crime').textContent = m.crime || '';
-    $('d-boisson').textContent = m.boisson || '';
-    $('d-arme').textContent = m.arme || '';
     $('d-depuis').textContent = m.depuis || '';
-    $('d-citation').textContent = m.citation || '';
     $('d-prime').textContent = m.prime || '';
+    construireBarillet(m);
+    construireTemoignages(m);
     var carte = $('d-carte');
     carte.textContent = m.rang + symbole(m);
     carte.style.color = ROUGES[m.couleur] ? 'var(--sang)' : 'var(--nuit)';

@@ -4,6 +4,11 @@
 
    - Une entrée { ... } par membre, dans l'ordre d'affichage.
    - couleur : "pique", "coeur", "trefle" ou "carreau"
+   - barillet : 6 caractéristiques notées de 0 à 6 balles.
+               Vous pouvez renommer une caractéristique (le texte entre
+               guillemets), en ajouter ou en retirer.
+   - temoignages : ce que les autres disent de lui. Autant de
+               { texte: '...', auteur: '...' } que vous voulez.
    - photos  : 1 à 4 photos par membre. Déposez les fichiers dans
                assets/img/membres/ avec exactement le même nom.
                Tant qu'un fichier n'existe pas, une silhouette s'affiche.
@@ -17,11 +22,12 @@ window.MEMBRES = [
     surnom: 'Brochard',
     nom: 'Florent',
     statut: 'Fondateur',
-    crime: '[Son crime le plus célèbre au Saloon]',
-    boisson: '[Sa boisson]',
-    arme: '[Son arme fatale]',
     depuis: '2019 · membre fondateur',
-    citation: '[Sa phrase culte]',
+    barillet: { 'Descente': 0, 'Ponctualité': 0, 'Mauvaise foi': 0, 'Charisme': 0, 'Chance au jeu': 0, 'Fiabilité': 0 },
+    temoignages: [
+      { texte: '[Ce que les autres disent de lui]', auteur: '[Surnom du témoin]' },
+      { texte: '[Un autre témoignage]', auteur: '[Surnom du témoin]' }
+    ],
     prime: '$ [000]',
     photos: [
       { src: 'assets/img/membres/1-portrait.jpg', legende: 'Portrait officiel' },
@@ -36,11 +42,12 @@ window.MEMBRES = [
     surnom: 'Vinaigre',
     nom: 'Nathan',
     statut: 'Fondateur',
-    crime: '[Son crime le plus célèbre au Saloon]',
-    boisson: '[Sa boisson]',
-    arme: '[Son arme fatale]',
     depuis: '2019 · membre fondateur',
-    citation: '[Sa phrase culte]',
+    barillet: { 'Descente': 0, 'Ponctualité': 0, 'Mauvaise foi': 0, 'Charisme': 0, 'Chance au jeu': 0, 'Fiabilité': 0 },
+    temoignages: [
+      { texte: '[Ce que les autres disent de lui]', auteur: '[Surnom du témoin]' },
+      { texte: '[Un autre témoignage]', auteur: '[Surnom du témoin]' }
+    ],
     prime: '$ [000]',
     photos: [
       { src: 'assets/img/membres/2-portrait.jpg', legende: 'Portrait officiel' },
@@ -55,11 +62,12 @@ window.MEMBRES = [
     surnom: 'Matelot',
     nom: 'Matteo',
     statut: 'Recherché',
-    crime: '[Son crime le plus célèbre au Saloon]',
-    boisson: '[Sa boisson]',
-    arme: '[Son arme fatale]',
     depuis: '2019',
-    citation: '[Sa phrase culte]',
+    barillet: { 'Descente': 0, 'Ponctualité': 0, 'Mauvaise foi': 0, 'Charisme': 0, 'Chance au jeu': 0, 'Fiabilité': 0 },
+    temoignages: [
+      { texte: '[Ce que les autres disent de lui]', auteur: '[Surnom du témoin]' },
+      { texte: '[Un autre témoignage]', auteur: '[Surnom du témoin]' }
+    ],
     prime: '$ [000]',
     photos: [
       { src: 'assets/img/membres/3-portrait.jpg', legende: 'Portrait officiel' },
@@ -74,11 +82,12 @@ window.MEMBRES = [
     surnom: 'Fantôme',
     nom: 'Enzo',
     statut: 'Recherché',
-    crime: '[Son crime le plus célèbre au Saloon]',
-    boisson: '[Sa boisson]',
-    arme: '[Son arme fatale]',
     depuis: '2020',
-    citation: '[Sa phrase culte]',
+    barillet: { 'Descente': 0, 'Ponctualité': 0, 'Mauvaise foi': 0, 'Charisme': 0, 'Chance au jeu': 0, 'Fiabilité': 0 },
+    temoignages: [
+      { texte: '[Ce que les autres disent de lui]', auteur: '[Surnom du témoin]' },
+      { texte: '[Un autre témoignage]', auteur: '[Surnom du témoin]' }
+    ],
     prime: '$ [000]',
     photos: [
       { src: 'assets/img/membres/4-portrait.jpg', legende: 'Portrait officiel' },
@@ -93,11 +102,12 @@ window.MEMBRES = [
     surnom: 'Alex',
     nom: 'Alec',
     statut: 'Recherché',
-    crime: '[Son crime le plus célèbre au Saloon]',
-    boisson: '[Sa boisson]',
-    arme: '[Son arme fatale]',
     depuis: '2020',
-    citation: '[Sa phrase culte]',
+    barillet: { 'Descente': 0, 'Ponctualité': 0, 'Mauvaise foi': 0, 'Charisme': 0, 'Chance au jeu': 0, 'Fiabilité': 0 },
+    temoignages: [
+      { texte: '[Ce que les autres disent de lui]', auteur: '[Surnom du témoin]' },
+      { texte: '[Un autre témoignage]', auteur: '[Surnom du témoin]' }
+    ],
     prime: '$ [000]',
     photos: [
       { src: 'assets/img/membres/5-portrait.jpg', legende: 'Portrait officiel' },
@@ -112,11 +122,12 @@ window.MEMBRES = [
     surnom: 'Loulou',
     nom: 'Louis',
     statut: 'Recherché',
-    crime: '[Son crime le plus célèbre au Saloon]',
-    boisson: '[Sa boisson]',
-    arme: '[Son arme fatale]',
     depuis: '2021',
-    citation: '[Sa phrase culte]',
+    barillet: { 'Descente': 0, 'Ponctualité': 0, 'Mauvaise foi': 0, 'Charisme': 0, 'Chance au jeu': 0, 'Fiabilité': 0 },
+    temoignages: [
+      { texte: '[Ce que les autres disent de lui]', auteur: '[Surnom du témoin]' },
+      { texte: '[Un autre témoignage]', auteur: '[Surnom du témoin]' }
+    ],
     prime: '$ [000]',
     photos: [
       { src: 'assets/img/membres/6-portrait.jpg', legende: 'Portrait officiel' },
@@ -131,11 +142,12 @@ window.MEMBRES = [
     surnom: 'Grand noir',
     nom: 'Etienne',
     statut: 'Recherché',
-    crime: '[Son crime le plus célèbre au Saloon]',
-    boisson: '[Sa boisson]',
-    arme: '[Son arme fatale]',
     depuis: '2021',
-    citation: '[Sa phrase culte]',
+    barillet: { 'Descente': 0, 'Ponctualité': 0, 'Mauvaise foi': 0, 'Charisme': 0, 'Chance au jeu': 0, 'Fiabilité': 0 },
+    temoignages: [
+      { texte: '[Ce que les autres disent de lui]', auteur: '[Surnom du témoin]' },
+      { texte: '[Un autre témoignage]', auteur: '[Surnom du témoin]' }
+    ],
     prime: '$ [000]',
     photos: [
       { src: 'assets/img/membres/7-portrait.jpg', legende: 'Portrait officiel' },
@@ -150,11 +162,12 @@ window.MEMBRES = [
     surnom: 'Thierry',
     nom: 'Maxime',
     statut: 'Recherché',
-    crime: '[Son crime le plus célèbre au Saloon]',
-    boisson: '[Sa boisson]',
-    arme: '[Son arme fatale]',
     depuis: '2021',
-    citation: '[Sa phrase culte]',
+    barillet: { 'Descente': 0, 'Ponctualité': 0, 'Mauvaise foi': 0, 'Charisme': 0, 'Chance au jeu': 0, 'Fiabilité': 0 },
+    temoignages: [
+      { texte: '[Ce que les autres disent de lui]', auteur: '[Surnom du témoin]' },
+      { texte: '[Un autre témoignage]', auteur: '[Surnom du témoin]' }
+    ],
     prime: '$ [000]',
     photos: [
       { src: 'assets/img/membres/8-portrait.jpg', legende: 'Portrait officiel' },
@@ -169,11 +182,12 @@ window.MEMBRES = [
     surnom: 'Barthoche',
     nom: 'Barthélémy',
     statut: 'Recherché',
-    crime: '[Son crime le plus célèbre au Saloon]',
-    boisson: '[Sa boisson]',
-    arme: '[Son arme fatale]',
     depuis: '2021',
-    citation: '[Sa phrase culte]',
+    barillet: { 'Descente': 0, 'Ponctualité': 0, 'Mauvaise foi': 0, 'Charisme': 0, 'Chance au jeu': 0, 'Fiabilité': 0 },
+    temoignages: [
+      { texte: '[Ce que les autres disent de lui]', auteur: '[Surnom du témoin]' },
+      { texte: '[Un autre témoignage]', auteur: '[Surnom du témoin]' }
+    ],
     prime: '$ [000]',
     photos: [
       { src: 'assets/img/membres/9-portrait.jpg', legende: 'Portrait officiel' },
@@ -188,11 +202,12 @@ window.MEMBRES = [
     surnom: 'Raphaël Gluksmann',
     nom: 'Maxens',
     statut: 'Recherché',
-    crime: '[Son crime le plus célèbre au Saloon]',
-    boisson: '[Sa boisson]',
-    arme: '[Son arme fatale]',
     depuis: 'Hiver 2024',
-    citation: '[Sa phrase culte]',
+    barillet: { 'Descente': 0, 'Ponctualité': 0, 'Mauvaise foi': 0, 'Charisme': 0, 'Chance au jeu': 0, 'Fiabilité': 0 },
+    temoignages: [
+      { texte: '[Ce que les autres disent de lui]', auteur: '[Surnom du témoin]' },
+      { texte: '[Un autre témoignage]', auteur: '[Surnom du témoin]' }
+    ],
     prime: '$ [000]',
     photos: [
       { src: 'assets/img/membres/10-portrait.jpg', legende: 'Portrait officiel' },
